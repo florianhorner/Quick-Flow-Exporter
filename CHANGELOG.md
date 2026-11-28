@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.4.16] - 2026-11-28
+
+### Changed
+
+- bump body-lint to v1.6 (#94)
+
 ## [1.4.15] - 2026-11-27
 
 ### Changed
