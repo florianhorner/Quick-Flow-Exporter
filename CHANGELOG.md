@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.4.18] - 2026-12-02
+
+### Fixed
+
+- bind to 127.0.0.1 by default and update default models (#84)
+
 ## [Unreleased]
 
 ### Security
